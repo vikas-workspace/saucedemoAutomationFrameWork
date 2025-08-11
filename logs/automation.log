@@ -1,0 +1,47 @@
+22: 48: 10. 490 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+22: 48: 11. 063 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+22: 48: 11. 368 [TestNG-tests-2] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+22: 48: 17. 894 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+22: 48: 20. 013 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Finished TC001_LoginTest  ****
+22: 51: 21. 051 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+22: 51: 21. 467 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+22: 51: 33. 483 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+22: 51: 37. 020 [TestNG-tests-2] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+22: 53: 57. 859 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+22: 53: 58. 487 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+22: 54: 08. 890 [TestNG-tests-2] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+22: 54: 09. 418 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+11: 57: 52. 007 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+11: 57: 52. 545 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+11: 58: 03. 857 [TestNG-tests-2] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+11: 58: 05. 973 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+11: 58: 12. 594 [TestNG-tests-2] %-51evel com.testCases.TC001_LoginTest - ****  Finished TC001_LoginTest  ****
+11: 58: 12. 606 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Finished TC001_LoginTest  ****
+12: 00: 18. 870 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+12: 00: 19. 387 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+12: 00: 27. 798 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+12: 00: 27. 970 [TestNG-tests-2] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+12: 02: 44. 985 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\testng.xml"
+12: 02: 45. 416 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\testng.xml
+
+12: 02: 51. 452 [main] %-51evel com.testCases.TC005_CheckoutTest - **** Starting  TC005_CheckoutTest ****
+12: 02: 51. 495 [main] %-51evel com.testCases.TC005_CheckoutTest - Navigating to Login Page and entering credentials.
+12: 02: 52. 850 [main] %-51evel com.testCases.TC005_CheckoutTest - Navigating to Products Page.
+12: 02: 52. 850 [main] %-51evel com.testCases.TC005_CheckoutTest - Sorting products by price: Low to High.
+12: 02: 53. 233 [main] %-51evel com.testCases.TC005_CheckoutTest - Navigate to cart.....
+12: 02: 53. 361 [main] %-51evel com.testCases.TC005_CheckoutTest - Opening cart to verify product.
+12: 02: 53. 652 [main] %-51evel com.testCases.TC005_CheckoutTest - 'Sauce Labs Onesie' successfully verified in cart.
+12: 02: 53. 652 [main] %-51evel com.testCases.TC005_CheckoutTest - Proceeding to checkout with FirstName, LastName, Postal Code
+12: 02: 54. 667 [main] %-51evel com.testCases.TC005_CheckoutTest - Validating order completion.
+12: 02: 54. 739 [main] %-51evel com.testCases.TC005_CheckoutTest - **** Finished TC005_CheckoutTest  ****

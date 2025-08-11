@@ -1,0 +1,53 @@
+21: 50: 55. 033 [main] %-51evel org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+21: 50: 55. 037 [main] %-51evel org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+21: 50: 55. 041 [main] %-51evel org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+21: 50: 59. 757 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Starting TC002_LoginDDT  ****
+21: 51: 01. 213 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Finished TC002_LoginDDT  ****
+21: 51: 04. 912 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Starting TC002_LoginDDT  ****
+21: 51: 06. 183 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Finished TC002_LoginDDT  ****
+21: 51: 09. 073 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Starting TC002_LoginDDT  ****
+21: 51: 19. 650 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Finished TC002_LoginDDT  ****
+21: 51: 22. 969 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Starting TC002_LoginDDT  ****
+21: 51: 33. 431 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Finished TC002_LoginDDT  ****
+21: 51: 38. 277 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Starting TC002_LoginDDT  ****
+21: 51: 45. 223 [main] %-51evel com.testCases.TC002_LoginDDT - ****  Finished TC002_LoginDDT  ****
+22: 02: 56. 867 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+22: 02: 57. 481 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+22: 03: 07. 615 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+22: 03: 09. 668 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Finished TC001_LoginTest  ****
+22: 04: 41. 345 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+22: 04: 41. 877 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+22: 04: 49. 368 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+22: 04: 50. 877 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Finished TC001_LoginTest  ****
+22: 33: 46. 885 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+22: 33: 47. 644 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+22: 33: 58. 765 [TestNG-tests-1] %-51evel com.testCases.TC005_CheckoutTest - ****  Starting TC001_LoginTest  ****
+22: 34: 00. 572 [TestNG-tests-1] %-51evel com.testCases.TC005_CheckoutTest - ****  Finished TC001_LoginTest  ****
+22: 39: 14. 856 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+22: 39: 15. 316 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+22: 39: 22. 171 [TestNG-tests-1] %-51evel com.testCases.TC005_CheckoutTest - ****  Starting TC001_LoginTest  ****
+22: 39: 23. 242 [TestNG-tests-1] %-51evel com.testCases.TC005_CheckoutTest - ****  Finished TC001_LoginTest  ****
+22: 45: 08. 584 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+22: 45: 09. 438 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+22: 45: 21. 776 [TestNG-tests-2] %-51evel com.testCases.TC005_CheckoutTest - **** Starting  TC005_CheckoutTest ****
+22: 45: 22. 100 [TestNG-tests-2] %-51evel com.testCases.TC005_CheckoutTest - Navigating to Login Page and entering credentials.
+22: 45: 25. 074 [TestNG-tests-1] %-51evel com.testCases.TC005_CheckoutTest - ****  Starting TC001_LoginTest  ****
+22: 45: 29. 552 [TestNG-tests-2] %-51evel com.testCases.TC005_CheckoutTest - Navigating to Products Page.
+22: 45: 29. 556 [TestNG-tests-2] %-51evel com.testCases.TC005_CheckoutTest - Sorting products by price: Low to High.
+22: 45: 29. 675 [TestNG-tests-1] %-51evel com.testCases.TC005_CheckoutTest - ****  Finished TC001_LoginTest  ****
+22: 46: 47. 816 [main] %-51evel org.testng.TestNG - suiteXmlPath: "F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml"
+22: 46: 48. 244 [main] %-51evel org.testng.internal.Utils - [TestNG] Running:
+  F:\Eclipse_workspace\saucedemoAutomationFrameWork\crossBrowserTesting.xml
+
+22: 47: 01. 397 [TestNG-tests-1] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****
+22: 47: 02. 432 [TestNG-tests-2] %-51evel com.testCases.TC001_LoginTest - ****  Starting TC001_LoginTest  ****

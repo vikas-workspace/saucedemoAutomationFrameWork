@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MasterSuite">
+
+    <listeners>
+
+		<listener class-name="com.utilites.ExtentReportManager" />
+
+	</listeners>
+
+
+  <test thread-count="5" name="Test">
+  
+  <parameter name="os" value="Windows" />
+  <parameter name="browser" value="chrome" />
+  
+  
+    <classes>
+    <!--   <class name="com.testCases.TC001_LoginTest"/>          -->
+    <!--   <class name="com.testCases.TC002_LoginDDT"/>           -->
+    <!--   <class name="com.testCases.TC003_ProductFilterTest"/>  -->
+    <!--   <class name="com.testCases.TC004_CartTest"/>           --> 
+            <class name="com.testCases.TC005_CheckoutTest"/>  
+     
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- MasterSuite -->
